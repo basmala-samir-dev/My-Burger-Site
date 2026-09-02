@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Landing Page</title>
+
+    <!-- 1. استدعاء خط Anton للعنوان (حل مشكلة الخط) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+
+    <!-- 2. استدعاء Font Awesome للأيقونات -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- 3. ربط ملف הـ CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header>
+        <nav class="navbar">
+            <ul>
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#reviews">Review</a></li>
+                <li><a href="#order">Order</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Hero Section -->
+    <section class="hero-section" id="home">
+    
+        <div class="hero-bg-image">
+            <img src="images/burger.jpeg" alt="Hero Burger Background">
+        </div>
+        
+        <div class="hero-content">
+            <h1 class="bg-title">PREMIUM BURGER</h1>
+            
+            <p class="description">
+                A fast-food burger restaurant serving fresh, juicy burgers made with quality ingredients. It offers quick service, tasty sides, and a simple, satisfying.
+            </p>
+
+            <div class="cta-group">
+                <a href="#" class="btn-order">ORDER NOW</a>
+                <a href="#" class="btn-arrow"><i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+<section class="about-page-section" id="about">
+        <div class="container">
+            <div class="about-grid">
+                
+                <div class="about-images">
+                    <div class="main-burger-img">
+                        <img src="images/burgar.jpeg" alt="Burger">
+                    </div>
+                    <div class="sub-shawarma-img">
+                        <img src="images/shawarma.jpeg" alt="Shawarma">
+                    </div>
+                </div>
+
+                <div class="about-text-content">
+                    <h1>ABOUT US</h1>
+                    <p class="desc-main">
+                        We are a fast-food burger restaurant dedicated to serving fresh, delicious, and high-quality meals in a quick and friendly way. Our passion is creating juicy burgers, crispy sides, and refreshing drinks that satisfy every craving. We focus on great taste, fast service, and a welcoming atmosphere, making us the perfect spot for a quick bite or a casual meal with friends and family.
+                    </p>
+
+                    <div class="another-box">
+                        <div class="another-content">
+                        <h3>Another</h3>
+                        <p class="desc-sub">
+                            We always strive to maintain high standards in food quality and customer service, ensuring every order is prepared with care and delivered fresh. Our goal is to provide a consistent and enjoyable experience that keeps our customers coming back again and again.
+                        </p>
+                    </div>
+                    <div class="another-img">
+                        <img src="images/stick.jpeg" alt="Another Dish">
+                    </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+<section class="menu-section" id="menu">
+    <div class="menu-container">
+        <!-- عنوان المنيو -->
+        <h2 class="section-title">OUR MENU</h2>
+
+        <!-- شبكة الـ 12 منتج (4 في كل صف) -->
+        <div class="menu-grid">
+            
+            <!-- المنتج 1 -->
+            <div class="menu-card">
+                <img src="images/yy.jpeg" alt="Burger">
+                <div class="menu-info">
+                    <h3>Onion Burger</h3>
+                    <p>Juicy beef burger topped with caramelized onions.</p>
+                    <span class="price">$20.00</span>
+                    <a href="#" class="order-btn">Order Now</a>
+                </div>
+            </div>
+
+            <!-- المنتج 2 -->
+            <div class="menu-card">
+                <img src="images/pp.jpeg" alt="Pizza">
+                <div class="menu-info">
+                    <h3>Pizza</h3>
+                    <p>​Loaded with melted cheese and toppings.</p>
+                    <span class="price">$18.00</span>
+                    <a href="#" class="order-btn">Order Now</a>
+                </div>
+            </div>
+
+            <!-- المنتج 3 -->
+            <div class="menu-card">
+                <img src="images/tt.jpeg" alt="Steak">
+                <div class="menu-info">
+                    <h3>Steak</h3>
+                    <p>​Grilled tender steak with rich flavor.</p>
+                    <span class="price">$25.00</span>
+                    <a href="#" class="order-btn">Order Now</a>
+                </div>
+            </div>
+
+            <!-- المنتج 4 -->
+            <div class="menu-card">
+                <img src="images/mm.jpeg" alt="Pasta">
+                <div class="menu-info">
+                    <h3>Pasta</h3>
+                    <p>Delicious pasta tossed in savory sauce.</p>
+                    <span class="price">$15.00</span>
+                    <a href="#" class="order-btn">Order Now</a>
+                </div>
+            </div>
+
+            <!-- المنتج 5 -->
+            <div class="menu-card">
+                <img src="images/hh.jpeg" alt="Chicken">
+                <div class="menu-info">
+                    <h3>Chicken</h3>
+                    <p>Golden roasted chicken with special herbs.</p>
+                    <span class="price">$22.00</span>
+                    <a href="#" class="order-btn">Order Now</a>
+                </div>
+            </div>
+
+            <!-- المنتج 6 -->
+            <div class="menu-card">
+                <img src="images/cc.jpeg" alt="Salad">
+                <div class="menu-info">
+                    <h3>Salad</h3>
+                    <p>Fresh garden greens with grilled chicken.</p>
+                    <span class="price">$10.00</span>
+                    <a href="#" class="order-btn">Order Now</a>
+                </div>
+            </div>
+
+            <!-- المنتج 7 -->
+            <div class="menu-card">
+                <img src="images/potatos.jpeg" alt="potatos">
+                <div class="menu-info">
+                    <h3>Cheese Fries</h3>
+                    <p>​Crispy french fries smothered in melted cheese.</p>
+                    <span class="price">$8.00</span>
+                    <a href="#" class="order-btn">Order Now</a>
+                </div>
+            </div>
+
+            <!-- المنتج 8 -->
+            <div class="menu-card">
+                <img src="images/bb.jpeg" alt="Burger">
+                <div class="menu-info">
+                    <h3>Crispy Chicken Burger</h3>
+                    <p>​Crunchy fried chicken with special sauce.</p>
+                    <span class="price">$16.80</span>
+                    <a href="#" class="order-btn">Order Now</a>
+                </div>
+            </div>
+
+            <!-- المنتج 9 -->
+            <div class="menu-card">
+                <img src="images/sha.jpeg" alt="Shawarma">
+                <div class="menu-info">
+                    <h3>Shawarma</h3>
+                    <p>Savory spiced meat wrapped in warm bread.</p>
+                    <span class="price">$28.00</span>
+                    <a href="#" class="order-btn">Order Now</a>
+                </div>
+            </div>
+
+            <!-- المنتج 10 -->
+            <div class="menu-card">
+                <img src="images/lazania.jpeg" alt="Lazania">
+                <div class="menu-info">
+                    <h3>Lasagna</h3>
+                    <p>Layered pasta baked with rich meat sauce.</p>
+                    <span class="price">$15.00</span>
+                    <a href="#" class="order-btn">Order Now</a>
+                </div>
+            </div>
+
+            <!-- المنتج 11 -->
+            <div class="menu-card">
+                <img src="images/chees.jpeg" alt="Mozzarella Sticks">
+                <div class="menu-info">
+                    <h3>Mozzarella Sticks</h3>
+                    <p>​Crispy fried cheese sticks with gooey center.</p>
+                    <span class="price">$17.00</span>
+                    <a href="#" class="order-btn">Order Now</a>
+                </div>
+            </div>
+
+            <!-- المنتج 12 -->
+            <div class="menu-card">
+                <img src="images/shish.jpeg" alt="shish Tawook">
+                <div class="menu-info">
+                    <h3>shish Tawook</h3>
+                    <p>​Marinated grilled chicken skewers with spices.</p>
+                    <span class="price">$20.00</span>
+                    <a href="#" class="order-btn">Order Now</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Gallery Section -->
+<section class="gallery-section" id="gallery">
+    <div class="gallery-container">
+        <!-- عنوان القسم -->
+        <h2 class="section-title">OUR GALLERY</h2>
+
+        <!-- شبكة الصور (6 صور: 3 فوق و 3 تحت) -->
+        <div class="gallery-grid">
+            
+            <!-- 1. دبابيس الفراخ (الطرف الشمال فوق) -->
+            <div class="gallery-item">
+                <img src="images/chicken-drumsticks.jpeg" alt="Chicken Drumsticks">
+                <div class="gallery-overlay">
+                    <h3>Chicken Drumsticks</h3>
+                    <a href="#order" class="gallery-btn">Order Now</a>
+                </div>
+            </div>
+
+            <!-- 2. البرجر المشتعل (النص فوق) -->
+            <div class="gallery-item">
+                <img src="images/burger-fire.jpeg" alt="Burger">
+                <div class="gallery-overlay">
+                    <h3>Juicy Burger</h3>
+                    <a href="#order" class="gallery-btn">Order Now</a>
+                </div>
+            </div>
+
+            <!-- 3. البيتزا (الطرف اليمين فوق) -->
+            <div class="gallery-item">
+                <img src="images/pepperoni-pizza.jpeg" alt="Pepperoni Pizza">
+                <div class="gallery-overlay">
+                    <h3>Pepperoni Pizza</h3>
+                    <a href="#order" class="gallery-btn">Order Now</a>
+                </div>
+            </div>
+
+            <!-- 4. عصير التوت (الطرف الشمال تحت) -->
+            <div class="gallery-item">
+                <img src="images/berry-juice.jpeg" alt="Berry Juice">
+                <div class="gallery-overlay">
+                    <h3>Berry Punch</h3>
+                    <a href="#order" class="gallery-btn">Order Now</a>
+                </div>
+            </div>
+
+            <!-- 5. عصير التوت الأزرق (النص تحت) -->
+            <div class="gallery-item">
+                <img src="images/blueberry-drink.jpeg" alt="Blueberry Drink">
+                <div class="gallery-overlay">
+                    <h3>Blueberry Sparkle</h3>
+                    <a href="#order" class="gallery-btn">Order Now</a>
+                </div>
+            </div>
+
+            <!-- 6. موهيتو النعناع والليمون (الطرف اليمين تحت) -->
+            <div class="gallery-item">
+                <img src="images/mint-mojito.jpeg" alt="Mint Mojito">
+                <div class="gallery-overlay">
+                    <h3>Mint Mojito</h3>
+                    <a href="#order" class="gallery-btn">Order Now</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Customer Reviews Section -->
+<section class="reviews-section" id="reviews">
+    <div class="reviews-container">
+        <!-- عنوان القسم -->
+        <h2 class="section-title">Customer <span style="color: #ffbc00;">Review</span></h2>
+
+        <!-- شبكة الكروت (4 كروت جنب بعض) -->
+        <div class="reviews-grid">
+            
+            <!-- الكارت الأول -->
+            <div class="review-card">
+                <div class="review-img">
+                    <img src="images/review1.jpeg" alt="Farid">
+                </div>
+                <h3>Mostafa</h3>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <!-- أيقونات السوشيال ميديا اللي بتظهر -->
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+                <p>Everything from the cheesy pizza to the refreshing drinks was top-notch. Will definitely order again!</p>
+            </div>
+
+            <!-- الكارت الثاني -->
+            <div class="review-card">
+                <div class="review-img">
+                    <img src="images/review2.jpeg" alt="Sarah">
+                </div>
+                <h3>Saja</h3>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+                <p>An amazing culinary experience! The cozy vibe of the menu and the rich taste made me order twice in one week.</p>
+            </div>
+
+            <!-- الكارت الثالث (المميز زي الفيديو) -->
+            <div class="review-card">
+                <div class="review-img">
+                    <img src="images/review3.jpeg" alt="Ahmed">
+                </div>
+                <h3>Khaled</h3>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+                <p>Best burger and pizza in town! The ingredients taste so fresh, and the service is exceptionally fast.</p>
+            </div>
+
+            <!-- الكارت الرابع -->
+            <div class="review-card">
+                <div class="review-img">
+                    <img src="images/review4.jpeg" alt="Layla">
+                </div>
+                <h3>Fayrouz</h3>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+                <p>The food was absolute perfection! Delivered hot, fresh, and packed with incredible flavors. Highly recommended!</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Order Section -->
+<section class="order-section" id="order">
+    <div class="order-container">
+        <!-- عنوان القسم -->
+        <h2 class="section-title">Place Your <span style="color: #ffbc00;">Order</span></h2>
+        <p class="order-subtitle">Fill out the form below to get your delicious meal delivered hot & fresh!</p>
+
+        <!-- نموذج الطلب -->
+        <form class="order-form">
+            <div class="form-group">
+                <input type="text" placeholder="Your Full Name" required>
+            </div>
+            <div class="form-group">
+                <input type="tel" placeholder="Phone Number" required>
+            </div>
+            <div class="form-group">
+                <select required>
+                   <option value="" disabled selected>Select Your Meal (Choose from 10 items)</option>
+                   <option value="classic-burger">1. Classic Beef Burger</option>
+                   <option value="double-cheese-burger">2. Double Cheeseburger</option>
+                   <option value="pepperoni-pizza">3. Pepperoni Supreme Pizza</option>
+                   <option value="margherita-pizza">4. Margherita Pizza</option>
+                   <option value="alfredo-pasta">5. Fettuccine Alfredo Pasta</option>
+                   <option value="mixed-grill">6. Mixed Grill Platter</option>
+                   <option value="crispy-chicken">7. Crispy Fried Chicken</option>
+                   <option value="caesar-salad">8. Fresh Caesar Salad</option>
+                   <option value="shawarma">9. Shawarma</option>
+                   <option value="mojito">10. Refreshing Mint Mojito</option>
+                </select>
+    
+            </div>
+            <div class="form-group">
+                <textarea placeholder="Delivery Address Details" rows="4" required></textarea>
+            </div>
+            <button type="submit" class="submit-btn">Confirm Order</button>
+        </form>
+    </div>
+</section>
+</body>
+</html>

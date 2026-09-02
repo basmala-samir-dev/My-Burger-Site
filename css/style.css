@@ -1,0 +1,779 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #0b0b0b;
+    color: #ffffff;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+/* =========================================
+   2. Header & Navigation
+   ========================================= */
+header {
+    width: 100%;
+    padding: 25px 50px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+
+.navbar ul {
+    display: flex;
+    justify-content: flex-end;
+    list-style: none;
+    gap: 30px;
+}
+
+.navbar a {
+    color: #cccccc;
+    text-decoration: none;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 18px;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.navbar a:hover, 
+.navbar a.active {
+    color: #ff6600;
+}
+
+.hero {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding-left: 120px;
+    overflow: hidden; /* عشان الصورة ما تطلعش بره حدود القسم */
+}
+
+/* تنسيق صورة الخلفية الجديدة */
+.hero-bg-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1; /* عشان تبقى تحت الكلام */
+}
+
+.hero-bg-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* عشان الصورة تملى المساحة من غير ما تتضغط */
+}
+
+/* طبقة تغميق خفيفة فوق الصورة عشان الكلام الأبيض يبان بوضوح */
+.hero::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(18, 18, 18, 0.75); /* خلفية سوداء شفافة */
+    z-index: 1;
+}
+
+/* نضمن إن الكلام فوق الخلفية والطبقة السوداء */
+.hero-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    max-width: 500px;
+    margin-top: 250px;
+    margin-left: 565px;
+}
+
+/* كلمة BURGER وتطبيق خط Anton المطلوبة */
+.bg-title {
+    font-family: 'Anton', 'Impact', sans-serif !important;
+    font-size: 130px;
+    font-weight: 400;
+    line-height: 0.85;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+    color: #e65100;
+    text-transform: uppercase;
+
+    /* ظل لبروز الكلمة فوق الخلفية الداكنة */
+    text-shadow: 3px 3px 10px rgba(0, 0, 0, 0.9);
+}
+
+.description {
+    font-size: 13px;
+    color: #dddddd;
+    line-height: 1.6;
+    margin-bottom: 25px;
+    font-weight: 300;
+}
+
+/* =========================================
+   5. Buttons Area (CTA)
+   ========================================= */
+.cta-group {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+
+.btn-order {
+    background-color: transparent;
+    border: 2px solid #e65100;
+    color: #ffffff;
+    padding: 10px 26px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+}
+
+.btn-order:hover {
+    background-color: #e65100;
+}
+
+.btn-arrow {
+    background-color: #e65100;
+    color: #ffffff;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-size: 13px;
+    transition: transform 0.3s ease;
+}
+
+.btn-arrow:hover {
+    transform: scale(1.1);
+}
+
+
+
+
+
+
+
+
+
+
+/* إعدادات القسم لتملى الشاشة بانتظام ومن غير فراغات */
+.about-page-section {
+    margin-top: 175px;
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 80px 50px;
+    background-color: #121212;
+    box-sizing: border-box;
+    z-index: 10;
+}
+
+.about-page-section .container {
+    width: 100%;
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+.about-grid {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    width: 100%;
+}
+
+/* 1. الحاوية الشمال للصور */
+.about-images {
+    flex: 1;
+    position: relative;
+    height: 490px;
+}
+
+/* صورة البرجر الكبيرة - كبرناها عرض وطول حوالي 30 بيكسل زي ما طلبتِ */
+.main-burger-img {
+    width: 300px;
+    height: 320px;
+    border: 2.5px solid #ff6600;
+    border-radius: 22px;
+    background-color: #121212;
+    padding: 10px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+/* صورة الشاورما الصغيرة - ثابتة ومظبوطة زي ما هي */
+.sub-shawarma-img {
+    width: 210px;
+    height: 210px;
+    border: 2.5px solid #ff6600;
+    border-radius: 22px;
+    background-color: #121212;
+    padding: 8px;
+    position: absolute;
+    bottom: 0;
+    left: 175px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+.about-images img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 14px;
+}
+
+/* 2. عمود النصوص اليمين */
+.about-text-content {
+    flex: 1.2;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+/* تكبير كلمة About Us ورفعها لفوق خالص */
+.about-text-content h1 {
+    font-size: 48px;
+    font-weight: 900;
+    color: #ff6600;
+    margin-top: -30px;
+    letter-spacing: 1px;
+}
+
+/* تكبير خط البراجراف الرئيسي لـ About Us */
+.desc-main {
+    color: #dcdcdc;
+    font-size: 15.5px;
+    line-height: 1.7;
+    margin-bottom: 10px; /* مسافة أوسع بين البراجراف ومربع Another زي ما طلبتِ */
+}
+
+/* 3. صندوق الـ Another (مربع، متناسق، وكلامه واضح) */
+.another-box {
+    border: 2.5px solid #ff6600;
+    border-radius: 22px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    background-color: transparent;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+    width: 550px;
+    height: 240px;
+    margin-top: 30px;
+}
+
+.another-content {
+    flex: 1;
+    overflow: hidden;
+}
+
+/* تكبير وتضخيم كلمة Another */
+.another-box h3 {
+    font-size: 22px;
+    color: #ff6600;
+    margin-bottom: 6px;
+    font-weight: 800;
+}
+
+/* براجراف Another بقى نفس حجم وقوة براجراف About Us */
+.desc-sub {
+    color: #c5c5c5;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+/* الصورة اللي جوه صندوق Another - كبرناها شوية عشان تبقى واضحة ومليانة حضور */
+.another-img {
+    width: 200px;
+    height: 200px;
+    border-radius: 14px;
+    overflow: hidden;
+    flex-shrink: 0;
+    background-color: #121212;
+    padding: 6px;
+    border: 2px solid #ff6600;
+}
+
+.another-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+/* تنسيق قسم المنيو بالكامل */
+.menu-section {
+    position: relative;
+    width: 100%;
+    padding: 80px 50px;
+    background-image: url('../images/kitchen.jpeg'); /* حطي هنا مسار صورة المطبخ بتاعتك */
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed; /* بتخلي الخلفية ثابتة وشيك وأنتِ بتعملي سكرول */
+}
+
+/* طبقة تغميق شفافة فوق الخلفية عشان المنتجات تبان بوضوح */
+.menu-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(18, 18, 18, 0.85);
+    z-index: 1;
+}
+
+.menu-container {
+    position: relative;
+    z-index: 2;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* عنوان OUR MENU */
+.section-title {
+    text-align: center;
+    font-size: 45px;
+    color: #ffbc00; /* اللون الأصفر المميز */
+    margin-bottom: 50px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+/* شبكة المنتجات: 4 أعمدة جنب بعض */
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 كاردز في السطر الواحد */
+    gap: 30px; /* المسافة بين الكاردز */
+}
+
+/* تصميم الكارد الواحد */
+.menu-card {
+    background-color: #1a1a1a;
+    border: 2px solid #ffbc00; /* الإطار الأصفر حوالين الكارد */
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+    padding-bottom: 20px;
+    transition: transform 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.menu-card:hover {
+    transform: translateY(-8px); /* حركة خفيفة لطيفة لما الماوس ييجي عليه */
+}
+
+/* صورة المنتج جوه الكارد */
+.menu-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+}
+
+/* معلومات المنتج (اسم، وصف، سعر، زرار) */
+.menu-info {
+    padding: 15px;
+}
+
+.menu-info h3 {
+    color: #fff;
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+.menu-info p {
+    color: #aaa;
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+.menu-info .price {
+    display: block;
+    color: #ffbc00;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* زرار Order Now */
+.order-btn {
+    display: inline-block;
+    background-color: #ffbc00;
+    color: #121212;
+    padding: 8px 25px;
+    border-radius: 4px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: background 0.3s;
+}
+
+.order-btn:hover {
+    background-color: #e0a800;
+}
+/* تنسيق قسم الجاليري بالكامل */
+.gallery-section {
+    position: relative;
+    width: 100%;
+    padding: 80px 50px;
+    background-image: url('../images/kitchen.jpeg'); /* نفس الخلفية ممتدة */
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+/* طبقة تغميق فوق الخلفية */
+.gallery-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(12, 12, 12, 0.85); /* أغمق شوية عشان الصور تبان أكتر */
+    z-index: 1;
+}
+
+.gallery-container {
+    position: relative;
+    z-index: 2;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* شبكة الصور: 3 أعمدة */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 صور في السطر الواحد */
+    gap: 20px; /* مسافات أضيق شوية عشان تدي إحساس بالامتلاء */
+}
+
+/* تنسيق الصورة الواحدة */
+.gallery-item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 8px;
+    aspect-ratio: 1 / 1; /* بيخلي الصورة مربعة تماماً زي ما طلبتِ */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    border: 2px solid #ffbc00; /* إطار أصفر شيك */
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* الصورة تملى المربع كله من غير ما تتقطع أهم حاجة فيها */
+    transition: transform 0.5s ease; /* أنيميشن زووم خفيف */
+}
+
+/* تأثير الـ Overlay لما الماوس ييجي عليها */
+.gallery-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4); /* بتغمق الصورة لما تقفي عليها */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    opacity: 0; /* مخفية في العادي */
+    transition: opacity 0.4s ease; /* أنيميشن ظهور ناعم */
+}
+
+.gallery-item:hover img {
+    transform: scale(1.1); /* بتعمل زووم خفيف للصورة */
+}
+
+.gallery-item:hover .gallery-overlay {
+    opacity: 1; /* بتظهر الكتابة واللون الغامق */
+}
+
+/* تنسيق اسم الأكلة فوق الصورة في الـ Hover */
+.gallery-overlay h3 {
+    color: #ffbc00; /* اللون الأصفر */
+    font-size: 22px;
+    text-transform: uppercase;
+    font-weight: bold;
+    text-align: center;
+    transform: translateY(20px); /* بتنزل لتحت شوية وتطلع تاني */
+    transition: transform 0.4s ease;
+}
+/* تنسيق زرار Order Now عشان يبقى شبه المنيو */
+.gallery-btn {
+    display: inline-block;
+    padding: 8px 20px;
+    background-color: #ffbc00; /* اللون الأصفر المميز */
+    color: #121212; /* لون خط غامق ومريح */
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 4px;
+    text-transform: uppercase;
+    font-size: 14px;
+    transform: translateY(20px);
+    transition: all 0.4s ease;
+}
+
+.gallery-btn:hover {
+    background-color: #ffa500; /* لون أصفر أغمق شوية عند الوقوف عليه بالماوس */
+    transform: scale(1.05);
+}
+
+/* الحركة عند الوقوف بالماوس (Hover) */
+.gallery-item:hover .gallery-overlay {
+    opacity: 1;
+}
+
+.gallery-item:hover .gallery-overlay h3,
+.gallery-item:hover .gallery-btn {
+    transform: translateY(0); /* الاسم والزرار يطلعوا لمكانهم الطبيعي بنعومة */
+}/* تنسيق قسم الريفيو بالكامل */
+.reviews-section {
+    position: relative;
+    width: 100%;
+    min-height: 100%;
+    padding: 170px 50px;
+    background-image: url('../images/kitchen.jpeg'); /* نفس خلفية المطبخ الممتدة */
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.reviews-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(12, 12, 12, 0.85);
+    z-index: 1;
+}
+
+.reviews-container {
+    position: relative;
+    z-index: 2;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* شبكة الكروت (4 أعمدة) */
+.reviews-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-top: 40px;
+}
+
+/* تنسيق الكارت الواحد */
+.review-card {
+    background-color: #121212;
+    border: 2px solid #333;
+    border-radius: 10px;
+    padding: 30px 20px;
+    text-align: center;
+    transition: all 0.4s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* الكارت المميز أو لما تقفي عليه بالماوس */
+.review-card:hover, .active-card {
+    border-color: #ffbc00; /* إطار أصفر فخم زي الفيديو */
+    transform: translateY(-5px);
+}
+
+/* الصورة الدائرية للعميل */
+.review-img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 2px solid #ffbc00;
+    margin-bottom: 15px;
+}
+
+.review-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* اسم الشخص */
+.review-card h3 {
+    color: #fff;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+/* النجوم صفراء */
+.stars {
+    color: #ffbc00;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+/* أيقونات السوشيال ميديا (مخفية وتظهر عند الهوفر أو في الكارت النشط) */
+.social-icons {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.social-icons a {
+    width: 30px;
+    height: 30px;
+    background-color: #222;
+    color: #ffbc00;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    background-color: #ffbc00;
+    color: #121212;
+}
+
+/* نص الريفيو */
+.review-card p {
+    color: #aaa;
+    font-size: 14px;
+    line-height: 1.5;
+}
+/* تنسيق قسم الأوردر بنفس روح الموقع */
+.order-section {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    padding: 120px 20px 80px;
+    background-image: url('../images/kitchen.jpeg'); /* نفس خلفية المطبخ الثابتة */
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 10;
+}
+
+/* طبقة التعتيم عشان الكلام يبان بوضوح */
+.order-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(12, 12, 12, 0.88);
+    z-index: 1;
+}
+
+.order-container {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 600px; /* صندوق متوسط الحجم ومرتب للنموذج */
+    background-color: #121212;
+    border: 2px solid #333;
+    border-radius: 12px;
+    padding: 40px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    transition: 0.3s;
+}
+
+.order-container:hover {
+    border-color: #ffbc00; /* إطار أصفر فخم عند التفاعل مع الكارت الكبير */
+}
+
+.order-subtitle {
+    color: #aaa;
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+/* تنسيق حقول الإدخال */
+.order-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 15px;
+    background-color: #1a1a1a;
+    border: 1px solid #333;
+    border-radius: 8px;
+    color: #fff;
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s;
+}
+
+/* تأثير لما المستخدم يضغط يكتب جوه الخانة */
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #ffbc00;
+    background-color: #222;
+}
+
+.form-group select {
+    cursor: pointer;
+}
+
+/* زرار تأكيد الطلب */
+.submit-btn {
+    width: 100%;
+    padding: 15px;
+    background-color: #ffbc00;
+    color: #121212;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.submit-btn:hover {
+    background-color: #e0a800;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(255, 188, 0, 0.3);
+}
